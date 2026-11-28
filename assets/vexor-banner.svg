@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">VEXOR — Learn. Build. Secure.</title>
+  <desc id="desc">Minimal dark banner with acid lime and electric purple accents for VEXOR.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C6FF3D"/>
+      <stop offset="1" stop-color="#9B5CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="#08090A"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M48 54h1104" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+  <path d="M48 306h1104" stroke="#fff" stroke-opacity=".12"/>
+  <circle cx="1090" cy="180" r="104" fill="none" stroke="#9B5CFF" stroke-opacity=".22" stroke-width="1.5"/>
+  <circle cx="1090" cy="180" r="76" fill="none" stroke="#C6FF3D" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <path d="M1050 180h80M1090 140v80" stroke="#C6FF3D" stroke-opacity=".6" stroke-width="1.5"/>
+  <circle cx="1090" cy="180" r="5" fill="#C6FF3D"/>
+  <text x="72" y="174" fill="#F4F5F2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="10">VEXOR</text>
+  <rect x="76" y="202" width="38" height="4" rx="2" fill="#C6FF3D"/>
+  <text x="76" y="252" fill="#A6AAA3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="3">LEARN  /  BUILD  /  SECURE</text>
+  <text x="76" y="284" fill="#777D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="1">A curious mind at the intersection of code and security.</text>
+  <text x="1120" y="286" text-anchor="end" fill="#9B5CFF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2">PROFILE / 001</text>
+</svg>
